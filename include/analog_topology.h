@@ -1,0 +1,8 @@
+#define ANALOG_TOPOLOGY_SHA256 "1875f5a6e96dc17585aeffc617eafbe6d54681e0a9339612f7a64ae5a74228fa"
+#define ANALOG_TOPOLOGY "effects_r09_r04_fast_raster_trial_v5"
+#define ANALOG_GAIN_PPM 172366u
+#define ANALOG_PATH_NOMINAL "effects_r09_jumper_adc3_nominal"
+#define ANALOG_PATH_RELATIVE "effects_r09_jumper_adc3_relative"
+#define ANALOG_SPI_HZ 10000000u
+#define ANALOG_PERIOD_TICKS 100u
+#define ANALOG_MIN_QUIET_TICKS 12u
